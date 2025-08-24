@@ -1,0 +1,22 @@
+{
+  "name": "1.0",
+  "version": "1.0.0",
+  "description": "conceitos para node",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch server.js",
+    "start": "node server.js"
+  },
+  "author": "Lucas Andrade",
+  "license": "ISC",
+  "dependencies": {
+    "@prisma/client": "^6.11.1",
+    "cors": "^2.8.5",
+    "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "prisma": "^6.11.1"
+  },
+  "keywords": []
+}
